@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-label="Lead2Cap">
+  <!-- Casual cap centered above the bold L with a visible gap -->
+  <g id="cap" fill="#C5A059">
+    <!-- Crown of the cap -->
+    <path d="M10 14 C10 6.5, 16.5 3, 23 3 C29.5 3, 34 6.5, 34 14 Z" />
+    <!-- Cap button on top -->
+    <circle cx="22" cy="2.5" r="1.5" />
+    <!-- Cap visor/brim extending slightly to the right -->
+    <path d="M9 14 L38 14 C39.5 14, 40 15.8, 38.5 16.3 L10 16.3 C8.5 16.3, 8 14, 9 14 Z" />
+  </g>
+  <!-- Bold prominent L with a clear gap below the cap (y=16.3 to y=21) -->
+  <path d="M13 21 H20 V43 H35 V49 H13 Z" fill="#F4F4F5" />
+  <!-- "ead2Cap" wordmark -->
+  <text x="38" y="49" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.025em" fill="#F4F4F5">ead<tspan fill="#C5A059">2</tspan>Cap</text>
+</svg>
