@@ -1,4 +1,4 @@
-/* Lead2Cap — Responsive Breakpoints & Accessibility Preferences */
+/* Leads2Cap â€” Responsive Breakpoints & Accessibility Preferences */
 @layer components {
   @media (max-width: 24rem) {
     .brand-link img {

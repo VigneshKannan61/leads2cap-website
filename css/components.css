@@ -1,4 +1,4 @@
-/* Lead2Cap — Reusable Components */
+/* Leads2Cap â€” Reusable Components */
 @layer components {
   .container {
     width: 100%;
@@ -135,7 +135,7 @@
   }
 
   .bullet-list li::before {
-    content: "—";
+    content: "â€”";
     color: var(--accent-primary);
     flex-shrink: 0;
   }
@@ -448,7 +448,7 @@
   }
 
   .faq-item[open] summary::after {
-    content: "−";
+    content: "âˆ’";
   }
 
   .faq-item p {

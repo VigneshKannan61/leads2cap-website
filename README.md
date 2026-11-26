@@ -1,10 +1,10 @@
-# Lead2Cap Marketing Website
+# Leads2Cap Marketing Website
 
-Official static marketing website for **Lead2Cap**, a founder-managed CRM and AI-powered lead management platform.
+Official static marketing website for **Leads2Cap**, a founder-managed CRM and AI-powered lead management platform.
 
 ## 1. Project Overview
 
-Lead2Cap helps businesses handle inbound inquiries, organize leads and customer contacts, recover missed calls, and streamline appointment workflows through a founder-managed platform and client dashboard.
+Leads2Cap helps businesses handle inbound inquiries, organize leads and customer contacts, recover missed calls, and streamline appointment workflows through a founder-managed platform and client dashboard.
 
 ## 2. Six-Page Website Structure
 
@@ -20,7 +20,7 @@ Lead2Cap helps businesses handle inbound inquiries, organize leads and customer 
 - **Markup**: Semantic HTML5
 - **Styling**: Modern CSS3 (Cascade Layers, Custom Properties, `clamp()`, Grid/Flexbox)
 - **Scripting**: Vanilla JavaScript (`defer`)
-- **Assets**: Original SVG logo (`assets/logo/lead2cap-logo.svg`) and favicon (`assets/logo/favicon.svg`)
+- **Assets**: Original SVG logo (`assets/logo/Leads2Cap-logo.svg`) and favicon (`assets/logo/favicon.svg`)
 - **Hosting**: Cloudflare Pages (static deployment from repository root)
 
 ## 4. Local Preview Instructions
@@ -49,7 +49,7 @@ If this folder is not yet initialized as a Git repository:
 ```sh
 git init
 git add .
-git commit -m "Initial Lead2Cap static website"
+git commit -m "Initial Leads2Cap static website"
 git branch -M main
 git remote add origin <YOUR_GITHUB_REPOSITORY_URL>
 git push -u origin main

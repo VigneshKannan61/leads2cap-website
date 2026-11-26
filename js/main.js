@@ -1,7 +1,7 @@
 /**
- * Lead2Cap — Site Configuration, Booking Modal & Contact Form
+ * Leads2Cap â€” Site Configuration, Booking Modal & Contact Form
  */
-const LEAD2CAP_CONFIG = {
+const Leads2Cap_CONFIG = {
   BOOKING_URL: 'https://cal.com/vigneshsystems/15min'
 };
 
@@ -18,12 +18,12 @@ function getOrCreateBookingDialog() {
     <div class="booking-dialog-header">
       <div>
         <strong id="booking-dialog-title">Book a Demo</strong>
-        <a href="${LEAD2CAP_CONFIG.BOOKING_URL}" target="_blank" rel="noopener noreferrer" class="booking-external-link">Open in new tab</a>
+        <a href="${Leads2Cap_CONFIG.BOOKING_URL}" target="_blank" rel="noopener noreferrer" class="booking-external-link">Open in new tab</a>
       </div>
       <button type="button" class="booking-dialog-close" aria-label="Close booking dialog">&times;</button>
     </div>
     <div class="booking-dialog-body">
-      <iframe src="${LEAD2CAP_CONFIG.BOOKING_URL}?embed=true" title="Schedule a Lead2Cap Demo on Cal.com" loading="lazy"></iframe>
+      <iframe src="${Leads2Cap_CONFIG.BOOKING_URL}?embed=true" title="Schedule a Leads2Cap Demo on Cal.com" loading="lazy"></iframe>
     </div>
   `;
 
@@ -44,7 +44,7 @@ function getOrCreateBookingDialog() {
 document.addEventListener('DOMContentLoaded', () => {
   const bookingLinks = document.querySelectorAll('[data-booking-cta]');
   bookingLinks.forEach((link) => {
-    link.setAttribute('href', LEAD2CAP_CONFIG.BOOKING_URL);
+    link.setAttribute('href', Leads2Cap_CONFIG.BOOKING_URL);
     link.addEventListener('click', (event) => {
       event.preventDefault();
       const dialog = getOrCreateBookingDialog();
