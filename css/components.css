@@ -493,6 +493,7 @@
   }
 
   .form-field input,
+  .form-field select,
   .form-field textarea {
     box-sizing: border-box;
     width: 100%;
@@ -505,6 +506,11 @@
     color: var(--text-main);
     font-family: inherit;
     font-size: var(--text-sm);
+  }
+
+  .form-field select {
+    color-scheme: dark;
+    cursor: pointer;
   }
 
   .form-field textarea {
