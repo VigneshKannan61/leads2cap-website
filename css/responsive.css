@@ -1,4 +1,4 @@
-/* Leads2Cap â€” Responsive Breakpoints & Accessibility Preferences */
+/* Leads2Cap — Responsive Breakpoints & Accessibility Preferences */
 @layer components {
   @media (max-width: 24rem) {
     .brand-link img {
@@ -93,5 +93,104 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Global responsive foundation & cross-device safeguards */
+html,
+body {
+  overflow-x: clip;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+.grid > *,
+.grid-2 > *,
+.grid-3 > *,
+.grid-4 > *,
+.hero-grid > *,
+.l2c-workflow-grid > * {
+  min-width: 0;
+}
+
+.table-scroll-wrap,
+.comparison-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .legal-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .section {
+    padding-block: 3.5rem;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .pricing-grid,
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    max-width: 100%;
+  }
+}
+
+@media (hover: none) {
+  .card:hover,
+  .btn:hover,
+  .pill:hover {
+    transform: none;
   }
 }

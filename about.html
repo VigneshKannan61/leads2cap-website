@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About — Leads2Cap</title>
   <meta name="description" content="Learn about Leads2Cap's managed-platform philosophy: helping businesses organize and respond to leads without managing complex automation infrastructure.">
-  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/responsive.css">
@@ -14,7 +17,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-link" aria-label="Leads2Cap Home">
-        <img src="assets/logo/lead2cap-logo.svg" alt="Leads2Cap" width="160" height="40">
+        <img src="assets/logo/lead2cap-logo.png" alt="Leads2Cap" width="160" height="40">
       </a>
       <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation menu">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -23,14 +26,72 @@
       </button>
       <nav id="primary-navigation" class="site-nav" data-nav-menu aria-label="Primary">
         <ul class="nav-list">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="features.html" class="nav-link">Features</a></li>
-          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li class="nav-dropdown" data-dropdown data-open="false">
+            <button type="button" class="nav-link nav-dropdown-trigger" data-dropdown-trigger aria-expanded="false">
+              Features
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-menu">
+              <div class="nav-dropdown-grid">
+                <div>
+                  <div class="nav-dropdown-group-title">Receptionist &amp; Routing</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="features/call-transfers.html" class="nav-dropdown-item"><strong>Call transfers</strong><span>Urgent callers reach your phone</span></a></li>
+                    <li><a href="features/inbox.html" class="nav-dropdown-item"><strong>Inbox</strong><span>Transcripts, recordings, follow-ups</span></a></li>
+                    <li><a href="features/notifications.html" class="nav-dropdown-item"><strong>Notifications</strong><span>Email and SMS after each call</span></a></li>
+                    <li><a href="features/analytics.html" class="nav-dropdown-item"><strong>Analytics</strong><span>Booked value and time saved</span></a></li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="nav-dropdown-group-title">Training &amp; Platform</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="features/knowledge-base.html" class="nav-dropdown-item"><strong>Knowledge base</strong><span>Learns your website and files</span></a></li>
+                    <li><a href="features/rules-and-quotes.html" class="nav-dropdown-item"><strong>Rules and quotes</strong><span>Train it in plain English</span></a></li>
+                    <li><a href="features/voices-and-languages.html" class="nav-dropdown-item"><strong>Voices and languages</strong><span>Natural voices, 70+ languages</span></a></li>
+                    <li><a href="features/integrations.html" class="nav-dropdown-item"><strong>Integrations</strong><span>Calendars and CRM sync</span></a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="nav-dropdown-footer">
+                <a href="features.html">All features &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-dropdown" data-dropdown data-open="false">
+            <button type="button" class="nav-link nav-dropdown-trigger" data-dropdown-trigger aria-expanded="false">
+              Solutions
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-menu">
+              <div class="nav-dropdown-grid">
+                <div>
+                  <div class="nav-dropdown-group-title">Service &amp; Local</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="solutions/home-services.html" class="nav-dropdown-item"><strong>Home Services</strong><span>HVAC, plumbing, electrical &amp; more</span></a></li>
+                    <li><a href="solutions/clinics-healthcare.html" class="nav-dropdown-item"><strong>Clinics &amp; Healthcare</strong><span>MedSpas, dental, PT &amp; clinics</span></a></li>
+                    <li><a href="solutions/automotive-repair.html" class="nav-dropdown-item"><strong>Automotive Repair</strong><span>Collision, dealerships, mobile &amp; fleet</span></a></li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="nav-dropdown-group-title">Professional &amp; B2B</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="solutions/legal-consulting.html" class="nav-dropdown-item"><strong>Legal Consulting</strong><span>Personal injury, family, criminal &amp; more</span></a></li>
+                    <li><a href="solutions/real-estate.html" class="nav-dropdown-item"><strong>Real Estate</strong><span>Brokerages, PM, investors &amp; title</span></a></li>
+                    <li><a href="solutions/b2b-agencies.html" class="nav-dropdown-item"><strong>B2B Agencies</strong><span>Marketing, dev, PR, SaaS &amp; staffing</span></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
           <li><a href="pricing.html" class="nav-link">Pricing</a></li>
-          <li><a href="about.html" class="nav-link" aria-current="page">About</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
-        <a href="#BOOKING_URL_PLACEHOLDER" class="btn btn-primary nav-cta" data-booking-cta>Book a Demo</a>
+        <div class="cta-group" style="gap: 0.5rem;"><a href="missed-call-calculator.html" class="btn btn-secondary nav-cta">ROI Calculator</a><a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary nav-cta" data-booking-cta>Book a Demo</a></div>
       </nav>
     </div>
   </header>
@@ -69,47 +130,92 @@
           <h2>See if Leads2Cap is the right fit for your business.</h2>
           <p>Book a demo to walk through the client dashboard and discuss your current inquiry workflow.</p>
           <div class="cta-group">
-            <a href="#BOOKING_URL_PLACEHOLDER" class="btn btn-primary" data-booking-cta>Book a Demo</a>
+            <a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary" data-booking-cta>Book a Demo</a>
             <a href="features.html" class="btn btn-secondary">Explore Features</a>
           </div>
         </div>
       </div>
     </section>
+    <section class="section section-subtle">
+      <div class="container" style="max-width: 52rem;">
+        <div class="card">
+          <span class="eyebrow">Founder</span>
+          <h2>Meet the founder</h2>
+          <p>Leads2Cap is founded and managed by Vignesh Kannan, a software developer with experience in customer operations and US healthcare back-office work.</p>
+          <p>Based in Chennai, India, Vignesh works remotely with service businesses to configure and maintain their receptionist and lead management workflows.</p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-top-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand-link" aria-label="Leads2Cap Home">
-            <img src="assets/logo/lead2cap-logo.svg" alt="Leads2Cap" width="128" height="32">
+            <img src="assets/logo/lead2cap-logo.png" alt="Leads2Cap" width="140" height="35">
           </a>
-          <p class="footer-tagline">Managed AI receptionist, missed-call recovery, and CRM workflows.</p>
+          <p class="footer-tagline">Founder-managed AI receptionist, instant missed-call SMS recovery, and automated CRM workflows built for growing service businesses.</p>
         </div>
-        <nav aria-label="Footer">
-          <ul class="footer-links">
-            <li><a href="index.html" class="nav-link">Home</a></li>
-            <li><a href="features.html" class="nav-link">Features</a></li>
-            <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
-            <li><a href="pricing.html" class="nav-link">Pricing</a></li>
-            <li><a href="about.html" class="nav-link">About</a></li>
-            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <div>
+          <div class="footer-col-title">Product</div>
+          <ul class="footer-col-list">
+            <li><a href="features.html">Features</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="missed-call-calculator.html">Missed Call Calculator</a></li>
           </ul>
-        </nav>
-        <div class="footer-social" aria-label="Social Media">
-          <a href="https://www.linkedin.com/in/vigneshsystems" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Leads2Cap on LinkedIn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-          </a>
-          <a href="https://www.instagram.com/vignesh.systems" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Leads2Cap on Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/vignesh.systems" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Leads2Cap on Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg>
-          </a>
+        </div>
+        <div>
+          <div class="footer-col-title">Features</div>
+          <ul class="footer-col-list">
+            <li><a href="features/inbox.html">Inbox</a></li>
+            <li><a href="features/call-transfers.html">Call Transfers</a></li>
+            <li><a href="features/notifications.html">Notifications</a></li>
+            <li><a href="features/knowledge-base.html">Knowledge Base</a></li>
+            <li><a href="features/rules-and-quotes.html">Rules &amp; Quotes</a></li>
+            <li><a href="features/voices-and-languages.html">Voices &amp; Languages</a></li>
+            <li><a href="features/analytics.html">Analytics</a></li>
+            <li><a href="features/integrations.html">Integrations</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-col-list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Leads2Cap. All rights reserved.</span>
+        <p>&copy; <span data-current-year></span> Leads2Cap. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social Media">
+          <a href="mailto:vigneshkannan.systems@gmail.com" class="footer-social-link" aria-label="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/vigneshsystems/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.instagram.com/vignesh.systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/vignesh.systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://x.com/vignesh_systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="X">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@vignesh.systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="TikTok">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          </a>
+          <a href="https://in.pinterest.com/vignesh_systems/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Pinterest">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.18-5.01 1.18-5.01s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.14-1.88 3.14-4.59 0-2.4-1.72-4.08-4.18-4.08-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.78.75 2.28.08.1.09.19.07.29-.08.31-.25 1-.28 1.14-.04.18-.15.22-.34.13-1.25-.58-2.03-2.41-2.03-3.88 0-3.16 2.3-6.06 6.62-6.06 3.48 0 6.18 2.48 6.18 5.79 0 3.45-2.18 6.23-5.2 6.23-1.01 0-1.97-.53-2.3-1.15l-.62 2.38c-.23.87-.84 1.97-1.25 2.64.94.29 1.94.45 2.98.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </footer>

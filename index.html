@@ -1,36 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Leads2Cap â€” Managed CRM &amp; AI Lead Management Platform</title>
-  <meta name="description" content="Leads2Cap is a founder-managed CRM and AI-powered lead management platform that helps businesses handle inbound inquiries, organize leads, and streamline appointments.">
-  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <title>Leads2Cap &mdash; Managed CRM &amp; AI Lead Management Platform</title>
+  <meta name="description"
+    content="Leads2Cap is a founder-managed CRM and AI-powered lead management platform that helps businesses handle inbound inquiries, organize leads, and streamline appointments.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-link" aria-label="Leads2Cap Home">
-        <img src="assets/logo/lead2cap-logo.svg" alt="Leads2Cap" width="160" height="40">
+        <img src="assets/logo/lead2cap-logo.png" alt="Leads2Cap" width="160" height="40">
       </a>
-      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation menu">
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-          <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
         </svg>
       </button>
       <nav id="primary-navigation" class="site-nav" data-nav-menu aria-label="Primary">
         <ul class="nav-list">
-          <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
-          <li><a href="features.html" class="nav-link">Features</a></li>
-          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li class="nav-dropdown" data-dropdown data-open="false">
+            <button type="button" class="nav-link nav-dropdown-trigger" data-dropdown-trigger aria-expanded="false">
+              Features
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="nav-dropdown-menu">
+              <div class="nav-dropdown-grid">
+                <div>
+                  <div class="nav-dropdown-group-title">Receptionist &amp; Routing</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="features/call-transfers.html" class="nav-dropdown-item"><strong>Call
+                          transfers</strong><span>Urgent callers reach your phone</span></a></li>
+                    <li><a href="features/inbox.html" class="nav-dropdown-item"><strong>Inbox</strong><span>Transcripts,
+                          recordings, follow-ups</span></a></li>
+                    <li><a href="features/notifications.html"
+                        class="nav-dropdown-item"><strong>Notifications</strong><span>Email and SMS after each
+                          call</span></a></li>
+                    <li><a href="features/analytics.html"
+                        class="nav-dropdown-item"><strong>Analytics</strong><span>Booked value and time saved</span></a>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="nav-dropdown-group-title">Training &amp; Platform</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="features/knowledge-base.html" class="nav-dropdown-item"><strong>Knowledge
+                          base</strong><span>Learns your website and files</span></a></li>
+                    <li><a href="features/rules-and-quotes.html" class="nav-dropdown-item"><strong>Rules and
+                          quotes</strong><span>Train it in plain English</span></a></li>
+                    <li><a href="features/voices-and-languages.html" class="nav-dropdown-item"><strong>Voices and
+                          languages</strong><span>Natural voices, 70+ languages</span></a></li>
+                    <li><a href="features/integrations.html"
+                        class="nav-dropdown-item"><strong>Integrations</strong><span>Calendars and CRM sync</span></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="nav-dropdown-footer">
+                <a href="features.html">All features &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-dropdown" data-dropdown data-open="false">
+            <button type="button" class="nav-link nav-dropdown-trigger" data-dropdown-trigger aria-expanded="false">
+              Solutions
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-menu">
+              <div class="nav-dropdown-grid">
+                <div>
+                  <div class="nav-dropdown-group-title">Service &amp; Local</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="solutions/home-services.html" class="nav-dropdown-item"><strong>Home Services</strong><span>HVAC, plumbing, electrical &amp; more</span></a></li>
+                    <li><a href="solutions/clinics-healthcare.html" class="nav-dropdown-item"><strong>Clinics &amp; Healthcare</strong><span>MedSpas, dental, PT &amp; clinics</span></a></li>
+                    <li><a href="solutions/automotive-repair.html" class="nav-dropdown-item"><strong>Automotive Repair</strong><span>Collision, dealerships, mobile &amp; fleet</span></a></li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="nav-dropdown-group-title">Professional &amp; B2B</div>
+                  <ul class="nav-dropdown-list">
+                    <li><a href="solutions/legal-consulting.html" class="nav-dropdown-item"><strong>Legal Consulting</strong><span>Personal injury, family, criminal &amp; more</span></a></li>
+                    <li><a href="solutions/real-estate.html" class="nav-dropdown-item"><strong>Real Estate</strong><span>Brokerages, PM, investors &amp; title</span></a></li>
+                    <li><a href="solutions/b2b-agencies.html" class="nav-dropdown-item"><strong>B2B Agencies</strong><span>Marketing, dev, PR, SaaS &amp; staffing</span></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
           <li><a href="pricing.html" class="nav-link">Pricing</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
-        <a href="#BOOKING_URL_PLACEHOLDER" class="btn btn-primary nav-cta" data-booking-cta>Book a Demo</a>
+        <div class="cta-group" style="gap: 0.5rem;"><a href="missed-call-calculator.html"
+            class="btn btn-secondary nav-cta">ROI Calculator</a><a href="https://cal.com/vigneshsystems/15min"
+            class="btn btn-primary nav-cta" data-booking-cta>Book a Demo</a></div>
       </nav>
     </div>
   </header>
@@ -38,107 +117,240 @@
   <main>
     <!-- Section 1: Hero -->
     <section class="section">
-      <div class="container hero-grid">
-        <div class="hero-copy">
+      <div class="container">
+        <div class="section-header" style="max-width: 48rem; margin-inline: auto; text-align: center;">
           <span class="eyebrow">Managed CRM &amp; AI Lead Management</span>
-          <h1>Capture every lead, automatically.</h1>
-          <p>Leads2Cap is a founder-managed CRM and AI lead management platform. We configure and maintain your inbound call handling, follow-ups, and scheduling workflowsâ€”so your team gets a ready-to-use client dashboard without managing automation tools.</p>
-          <div class="cta-group">
-            <a href="#BOOKING_URL_PLACEHOLDER" class="btn btn-primary" data-booking-cta>Book a Demo</a>
+          <h1>Turn every missed call into booked work.</h1>
+          <p>We configure and maintain your inbound call handling, missed-call SMS recovery, and calendar scheduling&mdash;so your team gets a ready-to-use client dashboard without managing complex automation tools.</p>
+          <div class="cta-group" style="justify-content: center; margin-top: 1.5rem;">
+            <a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary" data-booking-cta>Book a Demo</a>
             <a href="features.html" class="btn btn-secondary">Explore Features</a>
           </div>
         </div>
 
-        <figure class="hero-media">
-          <img src="assets/hero-section image.png" alt="Leads2Cap client dashboard preview" loading="eager">
+        <figure class="hero-media" style="max-width: 60rem; margin: 2.5rem auto 0;">
+          <img src="assets/hero-section image.webp" alt="Client dashboard preview" loading="eager">
+          <figcaption style="text-align: center; font-size: var(--text-xs); color: var(--text-muted); margin-top: 0.5rem;">Example dashboard &middot; Illustrative data</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Section 2: Platform Overview -->
+    <!-- Section 2: Problem / Pain Point -->
     <section class="section section-subtle">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Platform Overview</span>
-          <h2>Everyday business tools, configured and managed for you.</h2>
-          <p>Instead of piecing together separate phone, messaging, and spreadsheet tools, your team gets a single configured workspace for contacts, lead records, and appointmentsâ€”while we handle the technical setup and maintenance behind the scenes.</p>
+          <span class="eyebrow">Why It Matters</span>
+          <h2>Every missed call is a lead your competitor books</h2>
+          <p>When your team is busy with clients or on a job, unanswered calls go to voicemail&mdash;and callers move on
+            to the next business.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <img src="assets/highlights/home-book-lead.webp" alt="Book the lead while ready" class="card-highlight-img" loading="lazy">
+            <h3>Book the lead while they are ready</h3>
+            <p>Leads2Cap answers inbound inquiries immediately, qualifies the caller, and moves them straight toward a
+              scheduled appointment.</p>
+          </article>
+          <article class="card">
+            <img src="assets/highlights/home-route-team.webp" alt="Route inquiries to your team" class="card-highlight-img" loading="lazy">
+            <h3>Send the right inquiries to your team</h3>
+            <p>Urgent or high-value calls are routed according to your rules, while routine questions and booking
+              requests are handled automatically.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 3: Key Capabilities -->
+    <!-- Section 3: 4 Core Capabilities -->
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Key Capabilities</span>
-          <h2>Built for responsive lead handling</h2>
+          <span class="eyebrow">Core Capabilities</span>
+          <h2>Answer calls, follow up, and book appointments while you work</h2>
         </div>
-        <div class="grid-3">
+        <div class="grid-4">
           <article class="card">
-            <h3>CRM &amp; Lead Management</h3>
-            <p>Keep contact details, inquiry history, and lead status organized in one structured workspace.</p>
+            <img src="assets/highlights/cap-answers-calls.webp" alt="Answers your calls" class="card-highlight-img" loading="lazy">
+            <h3>Answers your calls</h3>
+            <p>Picks up inbound calls promptly with a natural, business-ready greeting configured for your brand.</p>
           </article>
           <article class="card">
-            <h3>AI Receptionist</h3>
-            <p>Answer inbound calls promptly, capture caller intent, and route inquiries according to your business rules.</p>
+            <img src="assets/highlights/cap-books-appointments.webp" alt="Books appointments" class="card-highlight-img" loading="lazy">
+            <h3>Books appointments</h3>
+            <p>Connects to your calendar so qualified leads can lock in a time without endless phone tag.</p>
           </article>
           <article class="card">
-            <h3>Missed-Call Recovery</h3>
-            <p>Follow up automatically when a call goes unanswered so potential customers are not lost.</p>
+            <img src="assets/highlights/cap-recovers-missed.webp" alt="Recovers missed calls" class="card-highlight-img" loading="lazy">
+            <h3>Recovers missed calls</h3>
+            <p>Triggers automated SMS follow-ups when a call is missed so potential customers stay engaged.</p>
           </article>
           <article class="card">
-            <h3>Automated Follow-Ups</h3>
-            <p>Send timely SMS follow-ups configured around your intake and qualification process.</p>
-          </article>
-          <article class="card">
-            <h3>Appointment Workflows</h3>
-            <p>Connect your calendar so qualified leads can move smoothly toward scheduled appointments.</p>
-          </article>
-          <article class="card">
-            <h3>Centralized Conversation History</h3>
-            <p>Review inbound call summaries, SMS follow-ups, and inquiry notes in one unified timeline.</p>
+            <img src="assets/highlights/cap-organizes-crm.webp" alt="Organizes your CRM" class="card-highlight-img" loading="lazy">
+            <h3>Organizes your CRM</h3>
+            <p>Logs contact details, call summaries, and inquiry status automatically in your client dashboard.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 4: How It Works -->
+    <!-- Section 4: Founder-Managed Setup -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Founder-Managed Setup</span>
+          <h2>We handle the setup. You stay in control.</h2>
+          <p>Leads2Cap is configured around your business, services, and booking process. The founder handles the technical work, while your team manages inquiries and follow-ups through one dashboard.</p>
+        </div>
+        <div class="cta-checklist" style="margin-top: 1.5rem;">
+          <ul class="cta-checklist-col">
+            <li><span style="color: var(--accent-primary);" aria-hidden="true">&#10003;</span><span>AI receptionist setup</span></li>
+            <li><span style="color: var(--accent-primary);" aria-hidden="true">&#10003;</span><span>Booking &amp; form connections</span></li>
+          </ul>
+          <ul class="cta-checklist-col">
+            <li><span style="color: var(--accent-primary);" aria-hidden="true">&#10003;</span><span>Missed-call replies &amp; follow-ups</span></li>
+            <li><span style="color: var(--accent-primary);" aria-hidden="true">&#10003;</span><span>Testing &amp; team training</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: 3 Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Built For Reliability</span>
+          <h2>Handle leads the way your best coordinator would</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Picks up when you need it to</h3>
+            <p>Whether after hours, during peak volume, or on weekends, every caller gets an immediate response.</p>
+          </article>
+          <article class="card">
+            <h3>Appointments booked without phone tag</h3>
+            <p>Automated SMS follow-ups and calendar workflows turn raw inquiries into confirmed bookings.</p>
+          </article>
+          <article class="card">
+            <h3>A person when the call needs one</h3>
+            <p>Custom routing rules ensure sensitive or complex inquiries reach your team right away.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: 4-Step Launch Flow -->
     <section class="section section-subtle">
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">How It Works</span>
-          <h2>A managed process from setup to daily use</h2>
+          <h2>Launch your managed AI &amp; CRM in days, not months</h2>
         </div>
-        <div class="grid-2">
+        <div class="grid-4">
           <article class="card">
-            <h3>Initial Business Discovery</h3>
-            <p>We review your inquiry flow, call handling preferences, and scheduling requirements.</p>
+            <span class="step-badge">1</span>
+            <h3>Book a Demo</h3>
+            <p>Tell us how your business handles calls and inquiries.</p>
           </article>
           <article class="card">
-            <h3>Platform Configuration</h3>
-            <p>We configure your AI receptionist, follow-up workflows, calendar integration, and CRM structure.</p>
+            <span class="step-badge">2</span>
+            <h3>Choose Your Plan</h3>
+            <p>Select a subscription and review your setup requirements.</p>
           </article>
           <article class="card">
-            <h3>Client Dashboard Access</h3>
-            <p>Your team logs in to manage contacts, review lead records, and track scheduled appointments.</p>
+            <span class="step-badge">3</span>
+            <h3>We Set Everything Up</h3>
+            <p>We configure your receptionist, booking connections, and follow-ups.</p>
           </article>
           <article class="card">
-            <h3>Ongoing Management &amp; Support</h3>
-            <p>We maintain the underlying integrations and workflows so your system stays reliable.</p>
+            <span class="step-badge">4</span>
+            <h3>Test &amp; Go Live</h3>
+            <p>Review your setup, learn your dashboard, and launch.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 5: Final CTA -->
+    <!-- Section 7: Control & Visibility -->
     <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Full Visibility</span>
+          <h2>You stay in control of every lead and conversation</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Update rules anytime</h3>
+            <p>Need to adjust your greeting, qualification questions, or routing rules? Just let us know and we update
+              your workflows.</p>
+          </article>
+          <article class="card">
+            <h3>Review every call in one place</h3>
+            <p>See inbound call summaries, SMS threads, and lead status updates in one centralized timeline.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Industries / Use Cases -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Who It's For</span>
+          <h2>Built for service businesses that rely on inbound leads</h2>
+          <p>From local service teams to growing agencies, Leads2Cap keeps every inquiry organized and followed up.</p>
+        </div>
+        <div class="industry-grid">
+          <a href="solutions/home-services.html" class="industry-pill">Home Services</a>
+          <a href="solutions/clinics-healthcare.html" class="industry-pill">Clinics &amp; Healthcare</a>
+          <a href="solutions/legal-consulting.html" class="industry-pill">Legal &amp; Consulting</a>
+          <a href="solutions/real-estate.html" class="industry-pill">Real Estate</a>
+          <a href="solutions/b2b-agencies.html" class="industry-pill">B2B Agencies</a>
+          <a href="solutions/automotive-repair.html" class="industry-pill">Automotive &amp; Repair</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Do I have to build or maintain the automations myself?</summary>
+            <p>No. Leads2Cap is founder-managed&mdash;we handle the initial setup, AI receptionist configuration, SMS
+              workflows, and ongoing maintenance for you.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens when a call goes unanswered?</summary>
+            <p>Our missed-call recovery workflow automatically sends a timely SMS follow-up to engage the caller and
+              guide them toward booking.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can Leads2Cap book appointments directly into my calendar?</summary>
+            <p>Yes. We connect your calendar during onboarding so qualified leads can move smoothly into scheduled
+              appointments.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where does my team view leads and call summaries?</summary>
+            <p>Everything&mdash;contact details, call summaries, SMS follow-ups, and appointment status&mdash;is
+              organized in your Leads2Cap client dashboard.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Final CTA -->
+    <section class="section section-subtle">
       <div class="container">
         <div class="card cta-card">
           <span class="eyebrow">Get Started</span>
-          <h2>See how Leads2Cap fits your workflow.</h2>
-          <p>Schedule a walkthrough of the client dashboard and discuss how we configure the platform for your business.</p>
+          <h2>Never miss another ready-to-book lead.</h2>
+          <p>Schedule a walkthrough of the client dashboard and see how we configure Leads2Cap for your business.</p>
           <div class="cta-group">
-            <a href="#BOOKING_URL_PLACEHOLDER" class="btn btn-primary" data-booking-cta>Book a Demo</a>
+            <a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary" data-booking-cta>Book a Demo</a>
             <a href="pricing.html" class="btn btn-secondary">View Pricing</a>
           </div>
         </div>
@@ -148,37 +360,71 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-top-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand-link" aria-label="Leads2Cap Home">
-            <img src="assets/logo/lead2cap-logo.svg" alt="Leads2Cap" width="128" height="32">
+            <img src="assets/logo/lead2cap-logo.png" alt="Leads2Cap" width="140" height="35">
           </a>
-          <p class="footer-tagline">Managed AI receptionist, missed-call recovery, and CRM workflows.</p>
+          <p class="footer-tagline">Founder-managed AI receptionist, instant missed-call SMS recovery, and automated CRM workflows built for growing service businesses.</p>
         </div>
-        <nav aria-label="Footer">
-          <ul class="footer-links">
-            <li><a href="index.html" class="nav-link">Home</a></li>
-            <li><a href="features.html" class="nav-link">Features</a></li>
-            <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
-            <li><a href="pricing.html" class="nav-link">Pricing</a></li>
-            <li><a href="about.html" class="nav-link">About</a></li>
-            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <div>
+          <div class="footer-col-title">Product</div>
+          <ul class="footer-col-list">
+            <li><a href="features.html">Features</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="missed-call-calculator.html">Missed Call Calculator</a></li>
           </ul>
-        </nav>
-        <div class="footer-social" aria-label="Social Media">
-          <a href="https://www.linkedin.com/in/vigneshsystems" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Leads2Cap on LinkedIn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-          </a>
-          <a href="https://www.instagram.com/vignesh.systems" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Leads2Cap on Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/vignesh.systems" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Leads2Cap on Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg>
-          </a>
+        </div>
+        <div>
+          <div class="footer-col-title">Features</div>
+          <ul class="footer-col-list">
+            <li><a href="features/inbox.html">Inbox</a></li>
+            <li><a href="features/call-transfers.html">Call Transfers</a></li>
+            <li><a href="features/notifications.html">Notifications</a></li>
+            <li><a href="features/knowledge-base.html">Knowledge Base</a></li>
+            <li><a href="features/rules-and-quotes.html">Rules &amp; Quotes</a></li>
+            <li><a href="features/voices-and-languages.html">Voices &amp; Languages</a></li>
+            <li><a href="features/analytics.html">Analytics</a></li>
+            <li><a href="features/integrations.html">Integrations</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-col-list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Leads2Cap. All rights reserved.</span>
+        <p>&copy; <span data-current-year></span> Leads2Cap. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social Media">
+          <a href="mailto:vigneshkannan.systems@gmail.com" class="footer-social-link" aria-label="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/vigneshsystems/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.instagram.com/vignesh.systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/vignesh.systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://x.com/vignesh_systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="X">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@vignesh.systems" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="TikTok">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          </a>
+          <a href="https://in.pinterest.com/vignesh_systems/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Pinterest">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.18-5.01 1.18-5.01s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.14-1.88 3.14-4.59 0-2.4-1.72-4.08-4.18-4.08-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.78.75 2.28.08.1.09.19.07.29-.08.31-.25 1-.28 1.14-.04.18-.15.22-.34.13-1.25-.58-2.03-2.41-2.03-3.88 0-3.16 2.3-6.06 6.62-6.06 3.48 0 6.18 2.48 6.18 5.79 0 3.45-2.18 6.23-5.2 6.23-1.01 0-1.97-.53-2.3-1.15l-.62 2.38c-.23.87-.84 1.97-1.25 2.64.94.29 1.94.45 2.98.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </footer>
@@ -186,4 +432,5 @@
   <script src="js/main.js" defer></script>
   <script src="js/navigation.js" defer></script>
 </body>
+
 </html>

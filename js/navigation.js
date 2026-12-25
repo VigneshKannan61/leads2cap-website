@@ -1,5 +1,5 @@
 /**
- * Leads2Cap â€” Navigation & Mobile Menu Controller
+ * Leads2Cap — Navigation & Mobile Menu Controller
  */
 document.addEventListener('DOMContentLoaded', () => {
   const toggleBtn = document.querySelector('[data-nav-toggle]');
