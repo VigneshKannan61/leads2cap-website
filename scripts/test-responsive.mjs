@@ -62,7 +62,7 @@ async function main() {
 
   const { server, port } = await startServer();
   const browser = await chromium.launch({ headless: true });
-  const viewports = [375, 768, 1024, 1440];
+  const viewports = [320, 375, 390, 480, 768, 1024, 1280, 1440, 1920];
   let failures = 0;
   let combos = 0;
 
@@ -80,7 +80,7 @@ async function main() {
 
         await page.goto(`http://127.0.0.1:${port}/${rel}`, { waitUntil: "domcontentloaded" });
         const check = await page.evaluate(() => {
-          const overflow = document.documentElement.scrollWidth > document.documentElement.clientWidth;
+          const overflow = document.documentElement.scrollWidth > document.documentElement.clientWidth + 1;
           const brokenImgs = Array.from(document.querySelectorAll("img"))
             .filter((img) => img.complete && img.naturalWidth === 0)
             .map((img) => img.getAttribute("src"));

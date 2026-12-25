@@ -110,9 +110,23 @@
 }
 
 /* Global responsive foundation & cross-device safeguards */
-html,
-body {
-  overflow-x: clip;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+a,
+p,
+h1,
+h2,
+h3,
+li {
+  overflow-wrap: break-word;
 }
 
 img,
