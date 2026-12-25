@@ -102,21 +102,21 @@
 
   <main>
     <!-- Hero + Interactive Calculator -->
-    <section class="section">
+    <section class="section calc-hero-section">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Calculator</span>
+        <div class="section-header calc-hero-header">
+          <span class="eyebrow">CALCULATOR</span>
           <h1>Missed Call Revenue Calculator</h1>
-          <p>Estimate how much revenue is slipping through the cracks when your team can&rsquo;t answer the phone.</p>
+          <p>Estimate how much revenue your business could recover by following up with missed callers.</p>
         </div>
 
-        <div class="grid-2" style="align-items: start; margin-top: 2rem;">
-          <div class="card">
-            <div style="display: grid; gap: 1.25rem;">
-              <label style="display: grid; gap: 0.4rem;">
-                <span>Trade / Industry</span>
-                <select id="calc-industry"
-                  style="padding: 0.625rem 0.75rem; border-radius: var(--radius-md); background: var(--surface-subtle); border: 1px solid var(--border-default); color: var(--text-main); font: inherit;">
+        <div class="grid-2 calc-grid">
+          <div class="card calc-card">
+            <h2 class="calc-card-heading">Your Business</h2>
+            <div class="calc-inputs">
+              <label class="calc-field">
+                <span>Industry</span>
+                <select id="calc-industry">
                   <option value="Home Services">Home Services</option>
                   <option value="Clinics & Healthcare">Clinics &amp; Healthcare</option>
                   <option value="Legal & Consulting">Legal &amp; Consulting</option>
@@ -127,163 +127,157 @@
                 </select>
               </label>
 
-              <div class="grid-2" style="gap: 1rem;">
-                <label style="display: grid; gap: 0.4rem;">
+              <div class="grid-2 calc-num-row">
+                <label class="calc-field">
                   <span>Missed calls per week</span>
-                  <input type="number" id="calc-calls" min="1" max="500" value="8"
-                    style="padding: 0.625rem 0.75rem; border-radius: var(--radius-md); background: var(--surface-subtle); border: 1px solid var(--border-default); color: var(--text-main); font: inherit;">
+                  <input type="number" id="calc-calls" min="1" max="500" value="8">
                 </label>
 
-                <label style="display: grid; gap: 0.4rem;">
-                  <span>Average job value ($)</span>
-                  <input type="number" id="calc-value" min="50" max="50000" step="25" value="450"
-                    style="padding: 0.625rem 0.75rem; border-radius: var(--radius-md); background: var(--surface-subtle); border: 1px solid var(--border-default); color: var(--text-main); font: inherit;">
+                <label class="calc-field">
+                  <span>Average customer value ($)</span>
+                  <input type="number" id="calc-value" min="50" max="50000" step="25" value="450">
                 </label>
               </div>
 
-              <label style="display: grid; gap: 0.4rem;">
-                <span style="display: flex; justify-content: space-between;"><span>% of calls that are real
-                    jobs</span><strong id="calc-real-val">60%</strong></span>
+              <label class="calc-field">
+                <span class="calc-slider-label"><span>Genuine customer inquiries</span><strong id="calc-real-val">60%</strong></span>
                 <input type="range" id="calc-real" min="10" max="100" value="60">
               </label>
 
-              <label style="display: grid; gap: 0.4rem;">
-                <span style="display: flex; justify-content: space-between;"><span>Booking rate if
-                    answered</span><strong id="calc-close-val">30%</strong></span>
+              <label class="calc-field">
+                <span class="calc-slider-label"><span>Booking rate</span><strong id="calc-close-val">30%</strong></span>
                 <input type="range" id="calc-close" min="5" max="90" value="30">
               </label>
 
-              <label style="display: grid; gap: 0.4rem;">
-                <span style="display: flex; justify-content: space-between;"><span>Projected recovery rate</span><strong id="calc-recovery-val">60%</strong></span>
+              <label class="calc-field">
+                <span class="calc-slider-label"><span>Estimated recovery rate</span><strong id="calc-recovery-val">60%</strong></span>
                 <input type="range" id="calc-recovery" min="10" max="100" value="60">
               </label>
             </div>
           </div>
 
-          <div class="card">
-            <span class="eyebrow">Estimated Monthly Revenue Opportunity</span>
-            <p id="calc-monthly-loss"
-              style="font-size: var(--text-4xl); font-weight: 700; color: var(--accent-primary); margin: 0.5rem 0;">
-              $2,786</p>
-            <p>That&rsquo;s <strong id="calc-annual-loss">$33,437</strong> per year, representing roughly <strong
-                id="calc-lost-jobs">6.2 lost jobs</strong> every month.</p>
-            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-default); display: grid; gap: 0.4rem; font-size: var(--text-sm);">
-  <div>Estimated recovered revenue: <strong id="calc-recovered">$1,672/mo</strong></div>
-  <div>Basic subscription (monthly billing): <strong>$759/mo ($9,108/yr)</strong></div>
-  <div>One-time setup cost: <strong>$1,500</strong></div>
-  <div>Estimated recurring net revenue opportunity: <strong id="calc-net-roi" style="color: #4ade80;">+$913/mo</strong></div>
-  <div>Estimated first-year result (after $10,608 total cost): <strong id="calc-first-year">$9,456</strong></div>
-  <p style="font-size: var(--text-xs); color: var(--text-muted); margin: 0.25rem 0 0;">Estimates represent gross revenue opportunity, not guaranteed profit. Annual billing ($607/mo, $7,284/yr + $1,500 setup = $8,784 first-year cost) lowers recurring cost.</p>
-</div><div>Estimated recurring net revenue opportunity: <strong id="calc-net-roi" style="color: #4ade80;">+$913/mo</strong></div><div>Estimated first-year result: <strong id="calc-first-year">$10,956</strong></div><p id="calc-setup-note" style="font-size: var(--text-xs); color: var(--text-muted); margin: 0.25rem 0 0;">Excludes one-time implementation fee (enter a quoted amount on the left to include it).</p></div>
-            <div class="cta-group" style="margin-top: 1.5rem;">
-              <a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary" style="width: 100%;" data-booking-cta>Book a
-                Demo &rarr;</a>
+          <div class="card calc-card calc-results-card">
+            <h2 class="calc-card-heading">Your Estimated Results</h2>
+            <span class="eyebrow calc-result-eyebrow">Potential monthly revenue at risk</span>
+            <p id="calc-monthly-loss" class="calc-hero-amount">$2,786</p>
+            <p class="calc-supporting">Approximately <strong id="calc-annual-loss">$33,437</strong> per year from <strong id="calc-lost-jobs">6.2 potential jobs</strong> per month.</p>
+
+            <div class="calc-divider"></div>
+
+            <div class="calc-result-rows">
+              <div class="calc-result-row">
+                <span>Estimated recovered revenue</span>
+                <strong id="calc-recovered">$1,672/mo</strong>
+              </div>
+              <div class="calc-result-row">
+                <span>Basic subscription</span>
+                <strong>&minus;$759/mo</strong>
+              </div>
             </div>
-            <p style="font-size: var(--text-xs); margin-top: 0.75rem;">These are estimates. Actual results may vary.</p>
+
+            <div class="calc-divider"></div>
+
+            <div class="calc-net-block">
+              <span class="calc-net-label">Estimated monthly revenue after subscription</span>
+              <strong id="calc-net-roi" class="calc-net-value">+$913/mo</strong>
+              <p class="calc-clarification">Before your service delivery costs, taxes and additional usage charges.</p>
+            </div>
+
+            <div class="cta-group calc-cta-group">
+              <a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary" style="width: 100%;" data-booking-cta>Book a Demo &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Your Leads2Cap Investment (4-Card Row) -->
+        <div class="calc-investment-section">
+          <h2 class="calc-investment-heading">Your Leads2Cap Investment</h2>
+          <div class="calc-investment-grid">
+            <article class="card calc-inv-card">
+              <h3 class="calc-inv-card-title">Monthly Plan</h3>
+              <strong class="calc-inv-amount">$759/month</strong>
+              <p class="calc-inv-desc">Pay monthly with a total subscription cost of $9,108 per year.</p>
+            </article>
+            <article class="card calc-inv-card">
+              <h3 class="calc-inv-card-title">Annual Plan <span class="calc-save-badge">Save 20%</span></h3>
+              <strong class="calc-inv-amount">$607/month</strong>
+              <p class="calc-inv-desc">Pay $7,284 annually and save $1,824 per year.</p>
+            </article>
+            <article class="card calc-inv-card">
+              <h3 class="calc-inv-card-title">One-Time Setup</h3>
+              <strong class="calc-inv-amount">$1,500</strong>
+              <p class="calc-inv-desc">Includes AI receptionist setup, booking connections, missed-call follow-ups, testing and team training.</p>
+            </article>
+            <article class="card calc-inv-card">
+              <h3 class="calc-inv-card-title">First-Year Revenue After Fees</h3>
+              <strong id="calc-first-year" class="calc-inv-amount calc-inv-amount-dynamic">+$9,456</strong>
+              <p class="calc-inv-desc">Estimated recovered revenue after 12 monthly payments and the one-time setup fee.</p>
+            </article>
+          </div>
+          <div class="calc-investment-footer">
+            <a href="pricing.html" class="calc-inv-link">View Plans &amp; Pricing &rarr;</a>
+            <p class="calc-inv-disclaimer">Estimates exclude service delivery costs, taxes and additional usage charges. Actual results may vary.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- What this calculator measures -->
+    <!-- Understanding your estimate -->
     <section class="section section-subtle">
       <div class="container">
         <div class="section-header">
-          <h2>What this missed call calculator measures</h2>
-          <p>It filters your missed calls down to real job opportunities, then applies your booking rate and average job
-            value.</p>
+          <h2>Understanding your estimate</h2>
+          <p>Here&rsquo;s how your business details help estimate potential missed revenue.</p>
         </div>
-        <div class="grid-2">
+        <div class="grid-4 calc-edu-grid">
           <article class="card">
-            <h3>Missed calls per week</h3>
-            <p>Include calls missed during jobs, while driving, at lunch, after hours, and on weekends.</p>
+            <h3>Missed Calls</h3>
+            <p>Include unanswered calls during business hours, busy periods, evenings and weekends.</p>
           </article>
           <article class="card">
-            <h3>Average job value</h3>
-            <p>Use completed revenue divided by completed jobs, or your blended average across service calls and
-              installs.</p>
+            <h3>Customer Value</h3>
+            <p>Enter the average revenue you earn from one completed service or paying customer.</p>
           </article>
           <article class="card">
-            <h3>% of calls that are real jobs</h3>
-            <p>Removes spam, vendors, wrong numbers, and existing customers who did not need a new job booked.</p>
+            <h3>Genuine Inquiries</h3>
+            <p>Estimate how many missed calls come from potential customers, excluding spam and unrelated calls.</p>
           </article>
           <article class="card">
-            <h3>Booking rate if answered</h3>
-            <p>The percentage of qualified phone leads that turn into an appointment, estimate, or paid job when
-              answered promptly.</p>
+            <h3>Booking &amp; Recovery</h3>
+            <p>Estimate how many genuine inquiries could turn into bookings and how many could be recovered through follow-up.</p>
           </article>
         </div>
+        <details class="faq-item calc-formula-accordion">
+          <summary>How is my estimate calculated?</summary>
+          <p>We estimate how many genuine customer inquiries you miss, apply your booking rate and multiply the result by your average customer value. Your estimated recovery rate determines how much of that opportunity you could recover.<br><br><code>monthly revenue at risk = missed calls per week &times; 4.3 &times; genuine inquiries % &times; booking rate % &times; average customer value</code></p>
+        </details>
       </div>
     </section>
 
-    <!-- How the math works -->
+    <!-- How Leads2Cap helps recover missed opportunities -->
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2>How the math works</h2>
-          <p>We use a straightforward, conservative formula based on real metrics that drive service businesses:</p>
+          <h2>How Leads2Cap helps recover missed opportunities</h2>
+          <p>Keep customer inquiries moving forward, even when your team is busy or unavailable.</p>
         </div>
-        <div class="card" style="text-align: center; font-family: monospace; font-size: var(--text-sm);">
-          monthly revenue at risk = missed calls per week &times; 4.3 &times; opportunity rate &times; booking rate
-          &times; average job value
-        </div>
-      </div>
-    </section>
-
-    <!-- Why businesses miss revenue -->
-    <section class="section section-subtle">
-      <div class="container">
-        <div class="section-header">
-          <h2>Why businesses miss revenue</h2>
-        </div>
-        <div class="grid-2">
+        <div class="grid-2 calc-benefits-grid">
           <article class="card">
-            <h3>On the Job / With Clients</h3>
-            <p>When you&rsquo;re focused on delivering work, you can&rsquo;t always stop to answer every incoming call.
-            </p>
+            <h3>When your team is busy</h3>
+            <p>The AI receptionist answers routine questions and captures new inquiries while your team focuses on customers.</p>
           </article>
           <article class="card">
-            <h3>Talking to a Customer</h3>
-            <p>Taking a call while speaking face-to-face hurts trust&mdash;but ignoring the phone loses the new lead.
-            </p>
+            <h3>When a call goes unanswered</h3>
+            <p>Eligible missed callers receive a follow-up message that helps restart the conversation.</p>
           </article>
           <article class="card">
-            <h3>Driving Between Jobs</h3>
-            <p>When you&rsquo;re on the road, you can&rsquo;t safely write down names, addresses, and job details.</p>
+            <h3>When your business is closed</h3>
+            <p>After-hours inquiries can be captured and routed for booking or staff follow-up.</p>
           </article>
           <article class="card">
-            <h3>After Hours &amp; Weekends</h3>
-            <p>Urgent inquiries happen 24/7. If you don&rsquo;t answer, callers immediately dial the next business on
-              Google.</p>
+            <h3>When leads need follow-up</h3>
+            <p>Your team can track inquiries, review conversations and manage next steps from one dashboard.</p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- What to do next -->
-    <section class="section">
-      <div class="container">
-        <div class="card cta-card">
-          <span class="eyebrow">Next Step</span>
-          <h2>What to do next</h2>
-          <p>Stop letting new leads go to voicemail. Leads2Cap&rsquo;s managed AI receptionist and missed-call SMS
-            recovery work 24/7 to plug your revenue leak.</p>
-          <div class="cta-checklist">
-            <ul class="cta-checklist-col">
-              <li><span aria-hidden="true">&#10003;</span><span>Answers every call instantly</span></li>
-              <li><span aria-hidden="true">&#10003;</span><span>Books appointments directly onto your calendar</span></li>
-              <li><span aria-hidden="true">&#10003;</span><span>Transfers emergencies to your phone</span></li>
-            </ul>
-            <ul class="cta-checklist-col">
-              <li><span aria-hidden="true">&#10003;</span><span>Captures caller details automatically</span></li>
-              <li><span aria-hidden="true">&#10003;</span><span>Takes detailed job notes and summaries</span></li>
-              <li><span aria-hidden="true">&#10003;</span><span>Costs a fraction of a full-time receptionist</span></li>
-            </ul>
-          </div>
-          <div class="cta-group">
-            <a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary" data-booking-cta>Book a Demo &rarr;</a>
-            <a href="pricing.html" class="btn btn-secondary">See Pricing</a>
-          </div>
         </div>
       </div>
     </section>
@@ -297,25 +291,40 @@
         </div>
         <div class="faq-list">
           <details class="faq-item">
-            <summary>What is a missed call revenue calculator?</summary>
-            <p>It estimates how much booked work may be at risk when calls go unanswered by filtering for real job
-              opportunities and applying your booking rate and average job value.</p>
+            <summary>How accurate is this estimate?</summary>
+            <p>The calculator uses your inputs to estimate potential revenue recovery. Actual results depend on your business, customer demand and follow-up effectiveness.</p>
           </details>
           <details class="faq-item">
-            <summary>Does this include after-hours calls?</summary>
-            <p>Yes. If your phone rings at night or on weekends and you don&rsquo;t answer, that&rsquo;s a missed
-              call&mdash;and often a high-value one.</p>
+            <summary>Should I include spam or after-hours calls?</summary>
+            <p>Include unanswered calls from all hours. Use the genuine inquiries slider to exclude spam, vendors and unrelated calls.</p>
           </details>
           <details class="faq-item">
-            <summary>Should I include spam calls or vendor calls?</summary>
-            <p>No. Lower the &ldquo;% of calls that are real jobs&rdquo; slider to filter out spam, vendors, and
-              non-buying calls.</p>
+            <summary>Does the calculator include Leads2Cap pricing?</summary>
+            <p>Yes. The monthly result deducts the Basic subscription. The first-year estimate also includes the $1,500 one-time setup fee. Additional usage charges and taxes are excluded.</p>
           </details>
           <details class="faq-item">
-            <summary>Will an AI receptionist replace my office manager?</summary>
-            <p>No. Leads2Cap handles repetitive frontline intake, missed-call recovery, and scheduling so your team can
-              focus on high-value operations.</p>
+            <summary>What does the $1,500 setup include?</summary>
+            <p>We configure your AI receptionist, connect supported booking and intake systems, set up follow-ups, test the workflow and train your team.</p>
           </details>
+          <details class="faq-item">
+            <summary>Will Leads2Cap replace my existing team?</summary>
+            <p>Leads2Cap supports your team by handling routine inquiries, missed-call follow-ups and booking coordination. Your staff remain in control of customer relationships and important decisions.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="card cta-card calc-final-cta">
+          <span class="eyebrow">GET STARTED</span>
+          <h2>Ready to recover more missed opportunities?</h2>
+          <p>See how Leads2Cap could help your business answer calls, follow up with potential customers and manage bookings.</p>
+          <div class="cta-group">
+            <a href="https://cal.com/vigneshsystems/15min" class="btn btn-primary" data-booking-cta>Book a Demo &rarr;</a>
+            <a href="pricing.html" class="btn btn-secondary">View Pricing</a>
+          </div>
         </div>
       </div>
     </section>

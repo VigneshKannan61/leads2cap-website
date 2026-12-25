@@ -194,3 +194,302 @@ canvas {
     transform: none;
   }
 }
+
+/* Scoped compact calculator layout (missed-call-calculator.html) */
+.calc-hero-header {
+  margin-bottom: 1.5rem;
+}
+
+.calc-hero-header h1 {
+  margin: 0.5rem 0 0.625rem;
+}
+
+.calc-grid {
+  max-width: 1050px;
+  margin-inline: auto;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.calc-grid .calc-card {
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.calc-card-heading {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 14px;
+  color: var(--text-main);
+}
+
+.calc-grid .calc-inputs {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.calc-field {
+  display: grid;
+  gap: 6px;
+  font-size: 0.875rem;
+  line-height: 1.3;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.calc-num-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  align-items: end;
+  box-sizing: border-box;
+}
+
+.calc-slider-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+}
+
+.calc-grid .calc-inputs select,
+.calc-grid .calc-inputs input[type="number"] {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-default);
+  color: var(--text-main);
+  font: inherit;
+  font-size: 0.9375rem;
+}
+
+.calc-grid .calc-inputs input[type="range"] {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin-inline: 0;
+  box-sizing: border-box;
+}
+
+.calc-result-eyebrow {
+  margin-bottom: 0.25rem;
+}
+
+.calc-grid .calc-hero-amount {
+  font-size: clamp(26px, 2.4vw, 34px);
+  font-weight: 700;
+  color: var(--accent-primary);
+  line-height: 1.15;
+  margin: 0.25rem 0;
+}
+
+.calc-supporting {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.calc-divider {
+  border-top: 1px solid var(--border-default);
+  margin: 0.75rem 0;
+}
+
+.calc-result-rows {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.calc-result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.calc-net-block {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.calc-net-label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.calc-net-value {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #4ade80;
+}
+
+.calc-clarification {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0.25rem 0 0;
+}
+
+.calc-cta-group {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+/* Your Leads2Cap Investment (4-Card Row) */
+.calc-investment-section {
+  max-width: 1050px;
+  margin: 1.75rem auto 0;
+}
+
+.calc-investment-heading {
+  font-size: clamp(22px, 2vw, 26px);
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 1rem;
+  color: var(--text-main);
+}
+
+.calc-investment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.calc-inv-card {
+  background: #171719;
+  border: 1px solid #29292D;
+  border-radius: 12px;
+  padding: 1.125rem;
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: 0.5rem;
+  text-align: left;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .calc-inv-card:hover {
+    border-color: var(--accent-primary, #C5A059);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(197, 160, 89, 0.12);
+  }
+}
+
+.calc-inv-card-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.calc-save-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-primary, #C5A059);
+  border: 1px solid var(--accent-primary, #C5A059);
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+}
+
+.calc-inv-amount {
+  font-size: clamp(22px, 1.8vw, 26px);
+  font-weight: 700;
+  color: var(--accent-primary, #C5A059);
+  line-height: 1.2;
+}
+
+.calc-inv-amount-dynamic {
+  color: #4ade80;
+}
+
+.calc-inv-desc {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-muted, #A1A1AA);
+  margin: 0;
+}
+
+.calc-investment-footer {
+  text-align: center;
+  margin-top: 0.875rem;
+}
+
+.calc-inv-link {
+  color: var(--accent-primary, #C5A059);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.calc-inv-disclaimer {
+  margin: 0.45rem 0 0;
+  font-size: 0.75rem;
+  color: var(--text-muted, #A1A1AA);
+}
+
+@media (max-width: 1024px) {
+  .calc-investment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .calc-investment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.calc-formula-accordion {
+  max-width: 800px;
+  margin: 1.5rem auto 0;
+}
+
+.calc-final-cta {
+  max-width: 1050px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .calc-grid .calc-card {
+    padding: 0.875rem 1rem;
+  }
+
+  .calc-grid .calc-inputs select,
+  .calc-grid .calc-inputs input[type="number"] {
+    font-size: 16px;
+  }
+
+  .calc-investment-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .calc-inv-col-divider {
+    border-left: none;
+    border-top: 1px solid var(--border-default);
+    padding-left: 0;
+    padding-top: 0.75rem;
+  }
+}
