@@ -22,10 +22,10 @@ window.LEADS2CAP_PRICING = {
       monthlyAnnualTotal: 5988,
       annualSavings: 1200,
       setup: 1500,
-      voiceMinutes: 300,
+      voiceMinutes: 250,
       voiceOverage: "$0.20/min",
-      smsSegments: 300,
-      websiteChats: 300,
+      smsSegments: 250,
+      websiteChats: 250,
       aiReceptionists: "1",
       concurrentCalls: 5,
       cta: "Get Basic"
@@ -39,10 +39,10 @@ window.LEADS2CAP_PRICING = {
       monthlyAnnualTotal: 9588,
       annualSavings: 1920,
       setup: 1500,
-      voiceMinutes: 800,
+      voiceMinutes: 600,
       voiceOverage: "$0.18/min",
-      smsSegments: 800,
-      websiteChats: 800,
+      smsSegments: 600,
+      websiteChats: 600,
       aiReceptionists: "Up to 3",
       concurrentCalls: 15,
       cta: "Get Pro"
@@ -63,14 +63,6 @@ window.LEADS2CAP_PRICING = {
       aiReceptionists: "Up to 5",
       concurrentCalls: "Unlimited",
       cta: "Get Scale"
-    },
-    enterprise: {
-      name: "Enterprise",
-      description: "Your own private SaaS",
-      monthly: null,
-      annualMonthly: null,
-      setup: "Custom",
-      cta: "Contact Us"
     }
   }
 };
