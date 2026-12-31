@@ -26,7 +26,7 @@ window.LEADS2CAP_PRICING = {
       voiceOverage: "$0.20/min",
       smsSegments: 300,
       websiteChats: 300,
-      aiAgents: "Up to 3",
+      aiReceptionists: "1",
       concurrentCalls: 5,
       cta: "Get Basic"
     },
@@ -43,7 +43,7 @@ window.LEADS2CAP_PRICING = {
       voiceOverage: "$0.18/min",
       smsSegments: 800,
       websiteChats: 800,
-      aiAgents: "Unlimited",
+      aiReceptionists: "Up to 3",
       concurrentCalls: 15,
       cta: "Get Pro"
     },
@@ -60,7 +60,7 @@ window.LEADS2CAP_PRICING = {
       voiceOverage: "$0.15/min",
       smsSegments: 1500,
       websiteChats: 1500,
-      aiAgents: "Unlimited",
+      aiReceptionists: "Up to 5",
       concurrentCalls: "Unlimited",
       cta: "Get Scale"
     },
