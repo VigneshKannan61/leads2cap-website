@@ -197,10 +197,10 @@ def main():
             file_errs.append(f"wf_steps={parser.workflow_steps}")
 
         # Pricing checks
-        if "$759/month" not in raw:
-            file_errs.append("missing $759/month")
-        if "$607/month" not in raw:
-            file_errs.append("missing $607/month")
+        if "$499/month" not in raw:
+            file_errs.append("missing $499/month")
+        if "$399/month" not in raw:
+            file_errs.append("missing $399/month")
         if "$1,500" not in raw:
             file_errs.append("missing $1,500")
 
